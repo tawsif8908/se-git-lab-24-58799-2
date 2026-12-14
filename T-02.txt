@@ -1,0 +1,10 @@
+Card: T-02
+User Story:
+As an Admin
+I want to add, update, and remove patient accounts
+So that I can manage patient accounts
+
+Acceptance Criteria:
+1. The system validates and saves a new patient's information.
+2. The system saves updated patient information successfully.
+3. The system removes a patient account after the admin confirms.
