@@ -1,0 +1,9 @@
+Card: T-01
+User Story:
+As an Admin
+I want to log in and log out of the administrator account
+So that I can securely access and leave the admin dashboard
+
+Acceptance Criteria:
+1. The system verifies the admin's credentials before giving access.
+2. The system allows the admin to log out successfully.
